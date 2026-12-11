@@ -36,6 +36,29 @@
     margin: 0 auto;
     padding: 20px 16px 48px;
   }
+  .art-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .nav-pill {
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--muted-foreground);
+    background: var(--btn-bg);
+    border: 1px solid var(--card-border);
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .nav-pill:hover { color: var(--foreground); background: var(--btn-hover); }
+  .nav-pill-active {
+    background: rgba(52,211,153,0.16);
+    color: #6ee7b7;
+    border-color: rgba(52,211,153,0.45);
+  }
   .page-header {
     display: flex;
     flex-wrap: wrap;
@@ -153,6 +176,7 @@
 </head>
 <body class="antialiased p-0 m-0">
   <main class="page-wrap">
+    <nav class="art-nav" aria-label="3D Artwork Gallery"><a class="nav-pill" href="https://jungle198935.github.io/artwork3-3d/">Artwork 3</a><a class="nav-pill" href="https://jungle198935.github.io/artwork4-3d/">Artwork 4</a><a class="nav-pill nav-pill-active" href="https://jungle198935.github.io/artwork5-3d/">Artwork 5</a></nav>
     <header class="page-header">
       <div>
         <h1 class="page-title">Artwork 5 &mdash; Photometric 3D Model &amp; Depth Maps</h1>

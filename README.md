@@ -2,6 +2,8 @@
 
 **Live Interactive 3D Viewer (GitHub Pages):** https://jungle198935.github.io/artwork5-3d/
 
+**3D Artwork Series:** [Artwork 3](https://jungle198935.github.io/artwork3-3d/) · [Artwork 4](https://jungle198935.github.io/artwork4-3d/) · [Artwork 5](https://jungle198935.github.io/artwork5-3d/)
+
 Reconstructed from **6 aligned multi-angle shots** (3 full-resolution 12 MP photos + 3 lighting-diverse 4K video frames) using Photometric Stereo and Screened Poisson surface integration (`art3d`).
 
 ## Reconstruction Metrics
